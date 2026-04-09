@@ -1,0 +1,3 @@
+@openzeppelin/contracts-upgradeable/=src/@openzeppelin/contracts-upgradeable/
+@openzeppelin/contracts/=src/@openzeppelin/contracts/
+contracts/=src/contracts/
